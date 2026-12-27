@@ -1,0 +1,12 @@
+name: "NeoMundi Integrations"
+description: "Open-source connectors that send measurements of AI model calls from agent and workflow frameworks to the NeoMundi API. Most of the 27 connectors are marked experimental."
+source_url: "https://github.com/neomundi-io/neomundi-integrations"
+category: "Testing AI Agents & LLM Apps"
+tags:
+  - "open-source"
+  - "evaluation"
+  - "ai-agents"
+featured: false
+icon_url: "https://icons.duckduckgo.com/ip3/neomundi.io.ico"
+markdown: "## Overview\n\nNeoMundi Integrations is a set of 27 connectors for measuring model calls in a workflow, chatbot or agent. It covers tools such as LangChain, LiteLLM, MLflow, n8n and the OpenAI Agents SDK. The project's README marks most of the connectors as experimental and some as beta.\n\n## Pricing\n\nThe connectors are open source. Live measurements need the NeoMundi API, a separate service with 500 free observations. The n8n example runs offline without an API key.\n\n## Links\n\n- Repository: <https://github.com/neomundi-io/neomundi-integrations>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-27 08:16"
